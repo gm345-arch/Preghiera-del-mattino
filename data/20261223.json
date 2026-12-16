@@ -1,0 +1,77 @@
+{
+  "data": "20261223",
+  "celebrazione": "Feria propria del 23 Dicembre",
+  "vangelo": {
+    "evangelista": "Luca",
+    "riferimento": "Lc 1,57-66",
+    "titolo": "Nascita di Giovanni Battista.",
+    "paragrafi": [
+      "In quei giorni, per Elisabetta si compì il tempo del parto e diede alla luce un figlio. I vicini e i parenti udirono che il Signore aveva manifestato in lei la sua grande misericordia, e si rallegravano con lei.\nOtto giorni dopo vennero per circoncidere il bambino e volevano chiamarlo con il nome di suo padre, Zaccarìa. Ma sua madre intervenne: «No, si chiamerà Giovanni». Le dissero: «Non c'è nessuno della tua parentela che si chiami con questo nome».\nAllora domandavano con cenni a suo padre come voleva che si chiamasse. Egli chiese una tavoletta e scrisse: «Giovanni è il suo nome». Tutti furono meravigliati. All'istante gli si aprì la bocca e gli si sciolse la lingua, e parlava benedicendo Dio.\nTutti i loro vicini furono presi da timore, e per tutta la regione montuosa della Giudea si discorreva di tutte queste cose. Tutti coloro che le udivano, le custodivano in cuor loro, dicendo: «Che sarà mai questo bambino?». E davvero la mano del Signore era con lui."
+    ]
+  },
+  "antifona": [
+    "Da Sion viene il Signore onnipotente,",
+    "viene a salvare il suo popolo."
+  ],
+  "salmo": {
+    "numero": "SALMO 107",
+    "titolo": "Lode a Dio e invocazione di aiuto",
+    "epigrafe": "Poiché il Figlio di Dio fu esaltato sopra i cieli, la sua gloria viene predicata su tutta la terra (Arnobio).",
+    "strofe": [
+      [
+        "Saldo è il mio cuore, Dio, †",
+        "  saldo è il mio cuore: *",
+        "  voglio cantare inni, anima mia."
+      ],
+      [
+        "Svegliatevi, arpa e cetra, *",
+        "  voglio svegliare l'aurora."
+      ],
+      [
+        "Ti loderò tra i popoli, Signore, *",
+        "  a te canterò inni tra le genti,",
+        "perché la tua bontà è grande fino ai cieli *",
+        "  e la tua verità fino alle nubi."
+      ],
+      [
+        "Innàlzati, Dio, sopra i cieli, *",
+        "  su tutta la terra la tua gloria.",
+        "Perché siano liberati i tuoi amici, *",
+        "  salvaci con la tua destra e ascoltaci."
+      ],
+      [
+        "Dio ha parlato nel suo santuario: †",
+        "  «Esulterò, voglio dividere Sichem *",
+        "  e misurare la valle di Succot;"
+      ],
+      [
+        "mio è Gàlaad, mio Manasse, †",
+        "  Efraim è l'elmo del mio capo, *",
+        "  Giuda il mio scettro."
+      ],
+      [
+        "Moab è il catino per lavarmi, †",
+        "  sull'Idumea getterò i miei sandali, *",
+        "  sulla Filistea canterò vittoria»."
+      ],
+      [
+        "Chi mi guiderà alla città fortificata, *",
+        "  chi mi condurrà fino all'Idumea?",
+        "Non forse tu, Dio, che ci hai respinti *",
+        "  e più non esci, Dio, con i nostri eserciti?"
+      ],
+      [
+        "Contro il nemico portaci soccorso, *",
+        "  poiché vana è la salvezza dell'uomo.",
+        "Con Dio noi faremo cose grandi *",
+        "  ed egli annienterà chi ci opprime."
+      ]
+    ]
+  },
+  "bloccato": false,
+  "fonti": {
+    "lodi": "https://www.chiesacattolica.it/la-liturgia-delle-ore/?data-liturgia=20261223&ora=lodi-mattutine",
+    "messa": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261223"
+  },
+  "aggiornato": "2026-12-16T13:31:44.316Z"
+}
