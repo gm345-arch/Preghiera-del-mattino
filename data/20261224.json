@@ -1,0 +1,83 @@
+{
+  "data": "20261224",
+  "celebrazione": "NATALE DEL SIGNORE (MESSA VESPERTINA NELLA VIGILIA) – SOLENNITÀ",
+  "vangelo": {
+    "evangelista": "Matteo",
+    "riferimento": "Mt 1,1-25",
+    "titolo": "Genealogia di Gesù Cristo, figlio di Davide.",
+    "paragrafi": [
+      "Genealogia di Gesù Cristo figlio di Davide, figlio di Abramo.\nAbramo generò Isacco, Isacco generò Giacobbe, Giacobbe generò Giuda e i suoi fratelli, Giuda generò Fares e Zara da Tamar, Fares generò Esrom, Esrom generò Aram, Aram generò Aminadàb, Aminadàb generò Naassòn, Naassòn generò Salmon, Salmon generò Booz da Racab, Booz generò Obed da Rut, Obed generò Iesse, Iesse generò il re Davide.\nDavide generò Salomone da quella che era stata la moglie di Urìa, Salomone generò Roboamo, Roboamo generò Abìa, Abìa generò Asaf, Asaf generò Giòsafat, Giòsafat generò Ioram, Ioram generò Ozìa, Ozìa generò Ioatàm, Ioatàm generò Àcaz, Àcaz generò Ezechìa, Ezechìa generò Manasse, Manasse generò Amos, Amos generò Giosìa, Giosìa generò Ieconìa e i suoi fratelli, al tempo della deportazione in Babilonia.\nDopo la deportazione in Babilonia, Ieconìa generò Salatièl, Salatièl generò Zorobabele, Zorobabele generò Abiùd, Abiùd generò Eliachìm, Eliachìm generò Azor, Azor generò Sadoc, Sadoc generò Achim, Achim generò Eliùd, Eliùd generò Eleàzar, Eleàzar generò Mattan, Mattan generò Giacobbe, Giacobbe generò Giuseppe, lo sposo di Maria, dalla quale è nato Gesù, chiamato Cristo.\nIn tal modo, tutte le generazioni da Abramo a Davide sono quattordici, da Davide fino alla deportazione in Babilonia quattordici, dalla deportazione in Babilonia a Cristo quattordici.\nCosì fu generato Gesù Cristo: sua madre Maria, essendo promessa sposa di Giuseppe, prima che andassero a vivere insieme si trovò incinta per opera dello Spirito Santo. Giuseppe suo sposo, poiché era uomo giusto e non voleva accusarla pubblicamente, pensò di ripudiarla in segreto.\nMentre però stava considerando queste cose, ecco, gli apparve in sogno un angelo del Signore e gli disse: «Giuseppe, figlio di Davide, non temere di prendere con te Maria, tua sposa. Infatti il bambino che è generato in lei viene dallo Spirito Santo; ella darà alla luce un figlio e tu lo chiamerai Gesù: egli infatti salverà il suo popolo dai suoi peccati».\nTutto questo è avvenuto perché si compisse ciò che era stato detto dal Signore per mezzo del profeta: «Ecco, la vergine concepirà e darà alla luce un figlio: a lui sarà dato il nome di Emmanuele», che significa «Dio con noi».\nQuando si destò dal sonno, Giuseppe fece come gli aveva ordinato l’angelo del Signore e prese con sé la sua sposa; senza che egli la conoscesse, ella diede alla luce un figlio ed egli lo chiamò Gesù."
+    ]
+  },
+  "antifona": [
+    "Tu, Betlemme,",
+    "non sei l’ultima borgata di Giudea;",
+    "da te uscirà un capo,",
+    "il pastore d’Israele mio popolo."
+  ],
+  "salmo": {
+    "numero": "SALMO 142, 1-11",
+    "titolo": "Preghiera nella tribolazione",
+    "epigrafe": "Siamo giustificati dalla fede in Cristo e non dalle opere della legge (Gal 2, 16).",
+    "strofe": [
+      [
+        "Signore, ascolta la mia preghiera, †",
+        "  porgi l’orecchio alla mia supplica,",
+        "  tu che sei fedele, *",
+        "  e per la tua giustizia rispondimi."
+      ],
+      [
+        "Non chiamare in giudizio il tuo servo: *",
+        "  nessun vivente davanti a te è giusto."
+      ],
+      [
+        "Il nemico mi perseguita, †",
+        "  calpesta a terra la mia vita, *",
+        "  mi ha relegato nelle tenebre",
+        "  come i morti da gran tempo."
+      ],
+      [
+        "In me languisce il mio spirito, *",
+        "  si agghiaccia il mio cuore."
+      ],
+      [
+        "Ricordo i giorni antichi, †",
+        "  ripenso a tutte le tue opere, *",
+        "  medito sui tuoi prodigi."
+      ],
+      [
+        "A te protendo le mie mani, *",
+        "  sono davanti a te come terra riarsa.",
+        "Rispondimi presto, Signore, *",
+        "  viene meno il mio spirito."
+      ],
+      [
+        "Non nascondermi il tuo volto, *",
+        "  perché non sia come chi scende nella fossa.",
+        "Al mattino fammi sentire la tua grazia, *",
+        "  poiché in te confido."
+      ],
+      [
+        "Fammi conoscere la strada da percorrere, *",
+        "  perché a te si innalza l’anima mia.",
+        "Salvami dai miei nemici, Signore, *",
+        "  a te mi affido."
+      ],
+      [
+        "Insegnami a compiere il tuo volere, †",
+        "  perché sei tu il mio Dio. *",
+        "  Il tuo spirito buono mi guidi in terra piana."
+      ],
+      [
+        "Per il tuo nome, Signore, fammi vivere, *",
+        "  liberami dall’angoscia, per la tua giustizia."
+      ]
+    ]
+  },
+  "bloccato": false,
+  "fonti": {
+    "lodi": "https://www.chiesacattolica.it/la-liturgia-delle-ore/?data-liturgia=20261224&ora=lodi-mattutine",
+    "messa": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261224"
+  },
+  "aggiornato": "2026-12-17T08:31:24.139Z"
+}
