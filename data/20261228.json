@@ -1,0 +1,59 @@
+{
+  "data": "20261228",
+  "celebrazione": "SANTI INNOCENTI, MARTIRI – FESTA",
+  "vangelo": {
+    "evangelista": "Matteo",
+    "riferimento": "Mt 2,13-18",
+    "titolo": "Erode mandò a uccidere tutti i bambini che stavano a Betlemme.",
+    "paragrafi": [
+      "I Magi erano appena partiti, quando un angelo del Signore apparve in sogno a Giuseppe e gli disse: «Àlzati, prendi con te il bambino e sua madre, fuggi in Egitto e resta là finché non ti avvertirò: Erode infatti vuole cercare il bambino per ucciderlo».\nEgli si alzò, nella notte, prese il bambino e sua madre e si rifugiò in Egitto, dove rimase fino alla morte di Erode, perché si compisse ciò che era stato detto dal Signore per mezzo del profeta:\n«Dall'Egitto ho chiamato mio figlio».\nQuando Erode si accorse che i Magi si erano presi gioco di lui, si infuriò e mandò a uccidere tutti i bambini che stavano a Betlemme e in tutto il suo territorio e che avevano da due anni in giù, secondo il tempo che aveva appreso con esattezza dai Magi.\nAllora si compì ciò che era stato detto per mezzo del profeta Geremìa:\n«Un grido è stato udito in Rama,\nun pianto e un lamento grande:\nRachele piange i suoi figli\ne non vuole essere consolata,\nperché non sono più»."
+    ]
+  },
+  "antifona": [
+    "Cammineranno con me in bianche vesti,",
+    "resi degni dal loro martirio, dice il Signore."
+  ],
+  "salmo": {
+    "numero": "SALMO 62, 2-9",
+    "titolo": "L'anima assetata del Signore",
+    "epigrafe": "La Chiesa ha sete del suo Salvatore, bramando di dissetarsi alla fonte dell’acqua viva che zampilla per la vita eterna (cfr. Cassiodoro).",
+    "strofe": [
+      [
+        "O Dio, tu sei il mio Dio, all’aurora ti cerco, *",
+        "  di te ha sete l’anima mia,",
+        "a te anela la mia carne, *",
+        "  come terra deserta, arida, senz’acqua."
+      ],
+      [
+        "Così nel santuario ti ho cercato, *",
+        "  per contemplare la tua potenza e la tua gloria.",
+        "Poiché la tua grazia vale più della vita, *",
+        "  le mie labbra diranno la tua lode."
+      ],
+      [
+        "Così ti benedirò finché io viva, *",
+        "  nel tuo nome alzerò le mie mani.",
+        "Mi sazierò come a lauto convito, *",
+        "  e con voci di gioia ti loderà la mia bocca."
+      ],
+      [
+        "Nel mio giaciglio di te mi ricordo, *",
+        "  penso a te nelle veglie notturne,",
+        "tu sei stato il mio aiuto; *",
+        "  esulto di gioia all’ombra delle tue ali."
+      ],
+      [
+        "A te si stringe *",
+        "  l’anima mia.",
+        "La forza della tua destra *",
+        "  mi sostiene."
+      ]
+    ]
+  },
+  "bloccato": false,
+  "fonti": {
+    "lodi": "https://www.chiesacattolica.it/la-liturgia-delle-ore/?data-liturgia=20261228&ora=lodi-mattutine",
+    "messa": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261228"
+  },
+  "aggiornato": "2026-12-21T09:01:01.979Z"
+}
