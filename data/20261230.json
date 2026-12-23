@@ -1,0 +1,61 @@
+{
+  "data": "20261230",
+  "celebrazione": "30 DICEMBRE – SESTO GIORNO FRA L'OTTAVA DI NATALE",
+  "vangelo": {
+    "evangelista": "Luca",
+    "riferimento": "Lc 2,36-40",
+    "titolo": "Anna parlava del bambino a quanti aspettavano la redenzione.",
+    "paragrafi": [
+      "[Maria e Giuseppe portarono il bambino a Gerusalemme per presentarlo al Signore.] C'era una profetessa, Anna, figlia di Fanuèle, della tribù di Aser. Era molto avanzata in età, aveva vissuto con il marito sette anni dopo il suo matrimonio, era poi rimasta vedova e ora aveva ottantaquattro anni. Non si allontanava mai dal tempio, servendo Dio notte e giorno con digiuni e preghiere. Sopraggiunta in quel momento, si mise anche lei a lodare Dio e parlava del bambino a quanti aspettavano la redenzione di Gerusalemme. Quando ebbero adempiuto ogni cosa secondo la legge del Signore, fecero ritorno in Galilea, alla loro città di Nàzaret. Il bambino cresceva e si fortificava, pieno di sapienza, e la grazia di Dio era su di lui."
+    ]
+  },
+  "antifona": [
+    "Pastori, chi avete visto?",
+    "Chi è apparso sulla terra?",
+    "Abbiamo visto un bambino",
+    "e gli angeli che lodavano il Signore, alleluia."
+  ],
+  "salmo": {
+    "numero": "SALMO 62, 2-9",
+    "titolo": "L'anima assetata del Signore",
+    "epigrafe": "La Chiesa ha sete del suo Salvatore, bramando di dissetarsi alla fonte dell’acqua viva che zampilla per la vita eterna (cfr. Cassiodoro).",
+    "strofe": [
+      [
+        "O Dio, tu sei il mio Dio, all’aurora ti cerco, *",
+        "  di te ha sete l’anima mia,",
+        "a te anela la mia carne, *",
+        "  come terra deserta, arida, senz’acqua."
+      ],
+      [
+        "Così nel santuario ti ho cercato, *",
+        "  per contemplare la tua potenza e la tua gloria.",
+        "Poiché la tua grazia vale più della vita, *",
+        "  le mie labbra diranno la tua lode."
+      ],
+      [
+        "Così ti benedirò finché io viva, *",
+        "  nel tuo nome alzerò le mie mani.",
+        "Mi sazierò come a lauto convito, *",
+        "  e con voci di gioia ti loderà la mia bocca."
+      ],
+      [
+        "Nel mio giaciglio di te mi ricordo, *",
+        "  penso a te nelle veglie notturne,",
+        "tu sei stato il mio aiuto; *",
+        "  esulto di gioia all’ombra delle tue ali."
+      ],
+      [
+        "A te si stringe *",
+        "  l’anima mia.",
+        "La forza della tua destra *",
+        "  mi sostiene."
+      ]
+    ]
+  },
+  "bloccato": false,
+  "fonti": {
+    "lodi": "https://www.chiesacattolica.it/la-liturgia-delle-ore/?data-liturgia=20261230&ora=lodi-mattutine",
+    "messa": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261230"
+  },
+  "aggiornato": "2026-12-23T08:51:47.471Z"
+}
