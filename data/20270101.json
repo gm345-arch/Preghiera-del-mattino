@@ -1,0 +1,61 @@
+{
+  "data": "20270101",
+  "celebrazione": "MARIA SANTISSIMA MADRE DI DIO – SOLENNITÀ",
+  "vangelo": {
+    "evangelista": "Luca",
+    "riferimento": "Lc 2,16-21",
+    "titolo": "I pastori trovarono Maria e Giuseppe e il bambino. Dopo otto giorni gli fu messo nome Gesù.",
+    "paragrafi": [
+      "In quel tempo, [i pastori] andarono, senza indugio, e trovarono Maria e Giuseppe e il bambino, adagiato nella mangiatoia. E dopo averlo visto, riferirono ciò che del bambino era stato detto loro.\nTutti quelli che udivano si stupirono delle cose dette loro dai pastori. Maria, da parte sua, custodiva tutte queste cose, meditandole nel suo cuore.\nI pastori se ne tornarono, glorificando e lodando Dio per tutto quello che avevano udito e visto, com'era stato detto loro.\nQuando furono compiuti gli otto giorni prescritti per la circoncisione, gli fu messo nome Gesù, come era stato chiamato dall'angelo prima che fosse concepito nel grembo."
+    ]
+  },
+  "antifona": [
+    "Un germoglio è spuntato da Iesse,",
+    "una stella è sorta da Giacobbe;",
+    "dalla Vergine è nato il Salvatore:",
+    "lode a te, nostro Dio."
+  ],
+  "salmo": {
+    "numero": "SALMO 62, 2-9",
+    "titolo": "L'anima assetata del Signore",
+    "epigrafe": "La Chiesa ha sete del suo Salvatore, bramando di dissetarsi alla fonte dell’acqua viva che zampilla per la vita eterna (cfr. Cassiodoro).",
+    "strofe": [
+      [
+        "O Dio, tu sei il mio Dio, all’aurora ti cerco, *",
+        "  di te ha sete l’anima mia,",
+        "a te anela la mia carne, *",
+        "  come terra deserta, arida, senz’acqua."
+      ],
+      [
+        "Così nel santuario ti ho cercato, *",
+        "  per contemplare la tua potenza e la tua gloria.",
+        "Poiché la tua grazia vale più della vita, *",
+        "  le mie labbra diranno la tua lode."
+      ],
+      [
+        "Così ti benedirò finché io viva, *",
+        "  nel tuo nome alzerò le mie mani.",
+        "Mi sazierò come a lauto convito, *",
+        "  e con voci di gioia ti loderà la mia bocca."
+      ],
+      [
+        "Nel mio giaciglio di te mi ricordo, *",
+        "  penso a te nelle veglie notturne,",
+        "tu sei stato il mio aiuto; *",
+        "  esulto di gioia all’ombra delle tue ali."
+      ],
+      [
+        "A te si stringe *",
+        "  l’anima mia.",
+        "La forza della tua destra *",
+        "  mi sostiene."
+      ]
+    ]
+  },
+  "bloccato": false,
+  "fonti": {
+    "lodi": "https://www.chiesacattolica.it/la-liturgia-delle-ore/?data-liturgia=20270101&ora=lodi-mattutine",
+    "messa": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20270101"
+  },
+  "aggiornato": "2026-12-25T09:06:10.615Z"
+}
