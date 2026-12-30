@@ -1,0 +1,60 @@
+{
+  "data": "20270106",
+  "celebrazione": "EPIFANIA DEL SIGNORE – MESSA DEL GIORNO – SOLENNITÀ",
+  "vangelo": {
+    "evangelista": "Matteo",
+    "riferimento": "Mt 2,1-12",
+    "titolo": "Siamo venuti dall'oriente per adorare il re.",
+    "paragrafi": [
+      "Nato Gesù a Betlemme di Giudea, al tempo del re Erode, ecco, alcuni Magi vennero da oriente a Gerusalemme e dicevano: «Dov'è colui che è nato, il re dei Giudei? Abbiamo visto spuntare la sua stella e siamo venuti ad adorarlo». All'udire questo, il re Erode restò turbato e con lui tutta Gerusalemme. Riuniti tutti i capi dei sacerdoti e gli scribi del popolo, si informava da loro sul luogo in cui doveva nascere il Cristo. Gli risposero: «A Betlemme di Giudea, perché così è scritto per mezzo del profeta: \"E tu, Betlemme, terra di Giuda, non sei davvero l'ultima delle città principali di Giuda: da te infatti uscirà un capo che sarà il pastore del mio popolo, Israele\"».\nAllora Erode, chiamati segretamente i Magi, si fece dire da loro con esattezza il tempo in cui era apparsa la stella e li inviò a Betlemme dicendo: «Andate e informatevi accuratamente sul bambino e, quando l'avrete trovato, fatemelo sapere, perché anch'io venga ad adorarlo».\nUdito il re, essi partirono. Ed ecco, la stella, che avevano visto spuntare, li precedeva, finché giunse e si fermò sopra il luogo dove si trovava il bambino. Al vedere la stella, provarono una gioia grandissima. Entrati nella casa, videro il bambino con Maria sua madre, si prostrarono e lo adorarono. Poi aprirono i loro scrigni e gli offrirono in dono oro, incenso e mirra. Avvertiti in sogno di non tornare da Erode, per un'altra strada fecero ritorno al loro paese."
+    ]
+  },
+  "antifona": [
+    "Dai loro tesori",
+    "i magi offrirono al Signore",
+    "oro, incenso e mirra, alleluia."
+  ],
+  "salmo": {
+    "numero": "SALMO 62, 2-9",
+    "titolo": "L'anima assetata del Signore",
+    "epigrafe": "La Chiesa ha sete del suo Salvatore, bramando di dissetarsi alla fonte dell’acqua viva che zampilla per la vita eterna (cfr. Cassiodoro).",
+    "strofe": [
+      [
+        "O Dio, tu sei il mio Dio, all’aurora ti cerco, *",
+        "  di te ha sete l’anima mia,",
+        "a te anela la mia carne, *",
+        "  come terra deserta, arida, senz’acqua."
+      ],
+      [
+        "Così nel santuario ti ho cercato, *",
+        "  per contemplare la tua potenza e la tua gloria.",
+        "Poiché la tua grazia vale più della vita, *",
+        "  le mie labbra diranno la tua lode."
+      ],
+      [
+        "Così ti benedirò finché io viva, *",
+        "  nel tuo nome alzerò le mie mani.",
+        "Mi sazierò come a lauto convito, *",
+        "  e con voci di gioia ti loderà la mia bocca."
+      ],
+      [
+        "Nel mio giaciglio di te mi ricordo, *",
+        "  penso a te nelle veglie notturne,",
+        "tu sei stato il mio aiuto; *",
+        "  esulto di gioia all’ombra delle tue ali."
+      ],
+      [
+        "A te si stringe *",
+        "  l’anima mia.",
+        "La forza della tua destra *",
+        "  mi sostiene."
+      ]
+    ]
+  },
+  "bloccato": false,
+  "fonti": {
+    "lodi": "https://www.chiesacattolica.it/la-liturgia-delle-ore/?data-liturgia=20270106&ora=lodi-mattutine",
+    "messa": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20270106"
+  },
+  "aggiornato": "2026-12-30T09:25:03.367Z"
+}
